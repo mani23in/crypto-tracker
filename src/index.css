@@ -3,3 +3,23 @@ body {
   margin: 0;
   padding: 0;
 }
+/* src/index.css */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  th, td {
+    font-size: 12px;
+    padding: 4px;
+  }
+  img {
+    width: 16px;
+  }
+}
